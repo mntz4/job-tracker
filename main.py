@@ -1,1 +1,1 @@
-print ("Welcome to Mntz Job-Tracker!")
+print("Welcome to Mntz Job-Tracker!")
